@@ -37,4 +37,8 @@ Paths are last-known (2026-11-28); check before relying on them.
   child is named by the kind of work (`feature/`, `docs/`, ...); landing into the parent is
   fast-forward only; the parent comes into the child by a plain merge; `start/` and `end/` tags.
   Commit and push only when Pavel says so.
+- **Jira** as in Iris (the rules in Projects Hub's `shared/jira/README.md`): space `ARIADNE` at
+  https://pavlogix.atlassian.net, the agent's own user `JIRA_AGENT` (ADRIANEAGENT); the keys in
+  Ariadne's own `.env` (gitignored), never in the chat. The tool: `venv\Scripts\python
+  scripts\jira.py` (`--project` for another space; `link A B` = A blocks B).
 - **Scratch** through Projects Hub's `tmp/<project>/`, never the Windows temp folder.
